@@ -1,0 +1,5 @@
+Cache manager with Ehcache
+
+Description: Configure Spring's cache abstraction to use Ehcache as the underlying cache provider. This involves adding the Ehcache dependency, providing an ehcache.xml configuration file, and enabling caching with @EnableCaching. Apply the @Cacheable annotation to a slow service method to demonstrate that its results are cached.
+
+Skills Tested: Caching concepts, Spring Cache abstraction, and Ehcache configuration.

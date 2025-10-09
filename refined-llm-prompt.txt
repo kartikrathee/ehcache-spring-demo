@@ -1,0 +1,56 @@
+Create a complete Spring Boot application that demonstrates Ehcache integration for performance optimization. Your solution should be a single Java file containing all necessary components.
+
+Requirements:
+
+1. **Spring Boot Application Setup**
+   - Create a main application class with @SpringBootApplication
+   - Include proper package structure and imports
+
+2. **Ehcache Configuration**
+   - Use Java-based configuration (not XML)
+   - Configure multiple cache regions with different TTL and size settings
+   - Use @EnableCaching annotation
+   - Create a Spring Cache Manager bean that integrates with Ehcache
+
+3. **Service Layer with Caching**
+   - Create a service class with multiple methods annotated with @Cacheable
+   - Simulate slow operations (database calls, API calls, complex calculations)
+   - Use different cache keys and cache names
+   - Include methods that demonstrate various caching scenarios
+
+4. **REST Controller for Testing**
+   - Create endpoints to test each cached service method
+   - Include performance metrics in responses (execution time, cache hit/miss status)
+   - Provide a metrics endpoint to show cache statistics
+
+5. **Entity Classes**
+   - Create simple POJO classes to represent cached data
+   - Include proper constructors, getters, setters, and toString methods
+
+6. **Performance Demonstration**
+   - Include timing mechanisms to show cache performance benefits
+   - Add logging to demonstrate when data is fetched vs retrieved from cache
+   - Create response wrappers that show execution time and cache status
+
+7. **Documentation and Comments**
+   - Include comprehensive JavaDoc comments
+   - Add inline comments explaining caching concepts
+   - Include Maven dependencies in comments
+   - Provide testing instructions
+
+Technical Specifications:
+- Use Spring Boot with Spring Cache abstraction
+- Configure Ehcache programmatically with CacheManagerBuilder
+- Implement at least 3 different cache regions with varying configurations
+- Include proper error handling and resource cleanup
+- Demonstrate cache expiration policies (TTL)
+- Show cache size limitations
+
+Expected Deliverables:
+- Single Java file with complete working application
+- Multiple cached service methods with different scenarios
+- REST endpoints for testing cache functionality
+- Performance metrics and monitoring capabilities
+- Clear documentation and usage instructions
+
+The solution should be production-ready and demonstrate best practices for caching in Spring applications using Ehcache.
